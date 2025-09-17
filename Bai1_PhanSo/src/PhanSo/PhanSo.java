@@ -11,16 +11,16 @@ import java.util.Scanner;
  * @author User
  */
 public class PhanSo {
-    private int tuSo;
-    private int mauSo;
+    private int tuSo_349;
+    private int mauSo_349;
     
     public PhanSo(){
-    tuSo = 0;
-    mauSo = 1;
+    tuSo_349 = 0;
+    mauSo_349 = 1;
     }
     public PhanSo(int tuSo, int mauSo){
-    this.tuSo = tuSo;
-    this.mauSo = mauSo;
+    this.tuSo_349 = tuSo;
+    this.mauSo_349 = mauSo;
     }
     public void nhapPS(Scanner sc){
         int a;
@@ -34,32 +34,32 @@ public class PhanSo {
                 System.out.println("Mau so khong duoc bang 0. Hay nhap lai!");
             }
             else{
-                tuSo = a;
-                mauSo = b;
+                tuSo_349 = a;
+                mauSo_349 = b;
             }
         } while (b==0);
     }
     public void hienThiPS(){
-        if (tuSo*mauSo<0) {
-            System.out.println("\n-"+Math.abs(tuSo)+"/"+Math.abs(mauSo));
+        if (tuSo_349*mauSo_349<0) {
+            System.out.println("\n-"+Math.abs(tuSo_349)+"/"+Math.abs(mauSo_349));
         }
         else{
-            System.out.println("\n "+Math.abs(tuSo)+"/"+Math.abs(mauSo));
+            System.out.println("\n "+Math.abs(tuSo_349)+"/"+Math.abs(mauSo_349));
         }
     }
     public PhanSo congPS(PhanSo ps2){
-        int a = tuSo*ps2.mauSo+ps2.tuSo*mauSo;
-        int b = mauSo*ps2.mauSo;
+        int a = tuSo_349*ps2.mauSo_349+ps2.tuSo_349*mauSo_349;
+        int b = mauSo_349*ps2.mauSo_349;
         return new PhanSo(a,b);
     }
     public PhanSo nhanPS(PhanSo ps2){
-        int a = tuSo*ps2.tuSo;
-        int b = mauSo*ps2.mauSo;
+        int a = tuSo_349*ps2.tuSo_349;
+        int b = mauSo_349*ps2.mauSo_349;
         return new PhanSo(a,b);
     }
     public PhanSo chiaPS(PhanSo ps2){
-        int a = tuSo*ps2.mauSo;
-        int b = mauSo*ps2.tuSo;
+        int a = tuSo_349*ps2.mauSo_349;
+        int b = mauSo_349*ps2.tuSo_349;
         return new PhanSo(a,b);
     }
     private int timUSCLN(int a, int b){
@@ -72,14 +72,14 @@ public class PhanSo {
         return b;
     }
     public boolean kiemTraToiGian(){
-        if(timUSCLN(tuSo, mauSo)==1){
+        if(timUSCLN(tuSo_349, mauSo_349)==1){
             return true;
         }
         return false;
     }
     public void toiGianPS(){
-        int x = timUSCLN(tuSo, mauSo);
-        tuSo/=x;
-        mauSo/=x;
+        int x = timUSCLN(tuSo_349, mauSo_349);
+        tuSo_349/=x;
+        mauSo_349/=x;
     }
 }
